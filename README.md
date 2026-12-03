@@ -11,7 +11,7 @@ Code, documentation and a runnable example for the Data Descriptor:
 
 ## What is here vs. on Zenodo
 
-- **This repository** contains the **code** (extraction, normalisation, validation and
+- **This repository** contains the **code** (extraction, normalization, validation and
   figure scripts), the human-authored **coding manual**, the **field dictionary**
   (`docs/schema.md`), and the **double-coding / field-validation records**
   (`validation/kappa_fulltext*.json`, `validation/beta_result.json`,
@@ -39,8 +39,8 @@ sic-growth-dataset/
 ├── coding_manual.md         # human-authored coding manual
 ├── docs/
 │   └── schema.md            # field dictionary (55 fields)
-├── validation/              # double-coding / field-validation recordsary (55 fields)
-├── scripts/                 # extraction, normalisation, validation, figures
+├── validation/              # double-coding / field-validation records (55 fields)
+├── scripts/                 # extraction, normalization, validation, figures
 └── examples/
     └── quickstart.py
 ```
@@ -70,13 +70,14 @@ then split it back into `raw2/` and run the deterministic, idempotent pipeline:
 python scripts/raw_csv_to_raw2.py  # raw_extraction_records.csv -> data/raw2/*.json
 python scripts/merge2.py          # raw2/*.json -> cases.csv
 python scripts/clean_cases.py   # -> 778 non-empty rows
-python scripts/data_fixes.py    # -> 754 cases (dedup + normalisation)
+python scripts/data_fixes.py    # general dedup, simulation flags, solvent normalization
+python scripts/dedup_by_doi.py  # merge duplicate DOI registrations
 python scripts/join_meta.py     # attach DOI-derived metadata
 ```
 
-The four steps reproduce the released file at row level (identical `case_id` set). The
+The five steps reproduce the released file at row level (identical `case_id` set). The
 released CSV additionally contains `solvent_full`, the `improved` defect relabel, and
-manually completed bibliographic metadata, applied after the four steps and documented
+manually completed bibliographic metadata, applied after the five steps and documented
 in the manuscript.
 
 ### Verification
@@ -90,10 +91,9 @@ python scripts/preupload_audit.py      # data ↔ paper ↔ schema audit
 
 - **Extraction model.** Structured extraction used **DeepSeek-V4-Pro** under the
   instructions in `coding_manual.md`.
-- **Blind re-coding.** the second coder's blind records are kept for provenance
-  coder's blind records; `merge2.py` skips it by design.
+- **Blind re-coding.** The second coder's blind records are kept in `validation/` for provenance; the released `cases.csv` carries only the primary coding, and `merge2.py` skips the re-coding columns by design.
 - **Units.** Temperatures in °C; growth rates in **µm/h**.
-- **ΔT.** Retained as reported; the sign convention is not normalised.
+- **ΔT.** Retained as reported; the sign convention is not normalized.
 
 ## Citation
 
@@ -106,7 +106,7 @@ If you use this dataset, please cite the Data Descriptor and the Zenodo archive:
              outcomes using a large language model},
   journal = {Scientific Data},
   year    = {2026},
-  note    = {Dataset DOI to be assigned upon Zenodo deposition}
+  doi     = {10.5281/zenodo.24774396}
 }
 ```
 
