@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite both the Data Descriptor and the Zenodo archive."
+type: software
+title: "SiC Solution Growth Dataset: code and documentation"
+abstract: >-
+  Code, documentation and supporting data for the Data Descriptor
+  "Text-mined dataset of silicon carbide solution growth with defect
+  outcomes using a large language model".
+authors:
+  - family-names: "Zhang"
+    given-names: "Xiying"
+  - family-names: "Yu"
+    given-names: "Wancheng"
+    email: "yuwancheng@sdu.edu.cn"
+  - family-names: "Zhao"
+    given-names: "Dongsheng"
+  - family-names: "Wang"
+    given-names: "Jianfei"
+  - family-names: "Chen"
+    given-names: "Yiyang"
+version: "1.0.0"
+date-released: "2026-01-01"
+license: MIT
+repository-code: "https://github.com/yuwancheng-sdu/sic-tssg-dataset"
+references:
+  - type: dataset
+    title: "SiC solution growth dataset (776 cases x 55 fields)"

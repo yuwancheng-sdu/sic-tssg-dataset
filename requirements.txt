@@ -1,0 +1,8 @@
+# Core dependencies
+pandas>=2.0        # data loading and analysis examples
+pypdf>=4.0         # PDF text extraction
+pypdfium2>=4.0     # full-page rendering (vector-drawn theses)
+Pillow>=10.0       # image processing / figure generation
+
+# Optional (manuscript rendering)
+# python-docx>=1.1
