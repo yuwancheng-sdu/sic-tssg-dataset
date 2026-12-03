@@ -12,19 +12,19 @@ Code, documentation and a runnable example for the Data Descriptor:
 ## What is here vs. on Zenodo
 
 - **This repository** contains the **code** (extraction, normalisation, validation and
-  figure scripts), the human-authored **coding manual**, and the **field dictionary**
-  (`docs/schema.md`).
+  figure scripts), the human-authored **coding manual**, the **field dictionary**
+  (`docs/schema.md`), and the **double-coding / field-validation records**
+  (`validation/kappa_fulltext*.json`, `validation/beta_result.json`,
+  `validation/field_result_*.json`).
 - **The dataset itself is archived on Zenodo** under a CC BY 4.0 licence and should be
-  cited via its DOI. The canonical, citable files are:
+  cited via its DOI. The Zenodo deposit contains exactly four files:
 
   | File (on Zenodo) | Description |
   |---|---|
-  | `cases.csv` | The dataset: 776 cases × 55 fields |
-  | `index_master.csv` | Registry of 482 screened papers (321 contribute cases) |
-  | `doi_metadata.csv` | DOI → year / first author / journal |
-  | `schema.md` | Field dictionary (55 fields) |
-  | `raw2/` | Raw extraction records (reproducibility) |
-  | `kappa_fulltext*.json`, `beta_result.json`, `field_result_*.json` | Double-coding / validation records |
+  | `cases.csv` | The dataset: 754 cases × 55 fields |
+  | `index_master.csv` | Registry of 468 screened papers (307 contribute cases), incl. `first_author` and `journal` |
+  | `raw_extraction_records.csv` | Raw structured extraction records (before cleaning/de-duplication) |
+  | `README.md` | Data description + full field dictionary (55 fields) |
 
   If the code and the data ever diverge, the Zenodo version is authoritative.
 
@@ -39,6 +39,7 @@ sic-growth-dataset/
 ├── coding_manual.md         # human-authored coding manual
 ├── docs/
 │   └── schema.md            # field dictionary (55 fields)
+├── validation/              # double-coding / field-validation recordsary (55 fields)
 ├── scripts/                 # extraction, normalisation, validation, figures
 └── examples/
     └── quickstart.py
@@ -61,14 +62,15 @@ solvent medians of Table 4, and prints the negative-data statistics.
 
 ## Reproducing the dataset
 
-The released `cases.csv` is regenerated from the Zenodo `raw2/` archive. Download the
-Zenodo deposit, place `raw2/`, `index_master.csv` and `doi_metadata.csv` under a local
-`data/` directory, then run the deterministic, idempotent pipeline:
+The released `cases.csv` is regenerated from the Zenodo `raw_extraction_records.csv`.
+Download the Zenodo deposit, place `raw_extraction_records.csv` at the repository root,
+then split it back into `raw2/` and run the deterministic, idempotent pipeline:
 
 ```bash
-python scripts/merge2.py        # raw2/*.json -> cases.csv (792 rows)
+python scripts/raw_csv_to_raw2.py  # raw_extraction_records.csv -> data/raw2/*.json
+python scripts/merge2.py          # raw2/*.json -> cases.csv
 python scripts/clean_cases.py   # -> 778 non-empty rows
-python scripts/data_fixes.py    # -> 776 cases (dedup + normalisation)
+python scripts/data_fixes.py    # -> 754 cases (dedup + normalisation)
 python scripts/join_meta.py     # attach DOI-derived metadata
 ```
 
@@ -88,7 +90,7 @@ python scripts/preupload_audit.py      # data ↔ paper ↔ schema audit
 
 - **Extraction model.** Structured extraction used **DeepSeek-V4-Pro** under the
   instructions in `coding_manual.md`.
-- **Blind re-coding.** `kappa_coderB.json` (on Zenodo, under `raw2/`) holds the second
+- **Blind re-coding.** the second coder's blind records are kept for provenance
   coder's blind records; `merge2.py` skips it by design.
 - **Units.** Temperatures in °C; growth rates in **µm/h**.
 - **ΔT.** Retained as reported; the sign convention is not normalised.

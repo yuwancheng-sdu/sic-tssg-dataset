@@ -1,0 +1,162 @@
+[
+ {
+  "case_id": "P402-C1",
+  "solvent": "",
+  "polytype": "4H",
+  "T_setpoint_C": "",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P104-C1",
+  "solvent": "other",
+  "polytype": "4H",
+  "T_setpoint_C": "",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P104-C2",
+  "solvent": "other",
+  "polytype": "4H",
+  "T_setpoint_C": "",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P288-C1",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "1800",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P288-C2",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "1850",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P171-C1",
+  "solvent": "Si",
+  "polytype": "4H",
+  "T_setpoint_C": "1649.85",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P171-C2",
+  "solvent": "Si-Al",
+  "polytype": "4H",
+  "T_setpoint_C": "1649.85",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P144-C1",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "2000",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P018-C1",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "1800",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": "37.5"
+ },
+ {
+  "case_id": "P018-C2",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "1800",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": "100"
+ },
+ {
+  "case_id": "P136-C1",
+  "solvent": "Si-Ti",
+  "polytype": "4H",
+  "T_setpoint_C": "2000",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P265-C1",
+  "solvent": "other",
+  "polytype": "mixed",
+  "T_setpoint_C": "",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": "76"
+ },
+ {
+  "case_id": "P265-C2",
+  "solvent": "other",
+  "polytype": "4H",
+  "T_setpoint_C": "",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": "28"
+ },
+ {
+  "case_id": "P153-C1",
+  "solvent": "Si-Cr",
+  "polytype": "3C",
+  "T_setpoint_C": "1850",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P214-C1",
+  "solvent": "Si-Ti",
+  "polytype": "4H",
+  "T_setpoint_C": "1940",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P114-C1",
+  "solvent": "Si",
+  "polytype": "4H",
+  "T_setpoint_C": "1700",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P469-C1",
+  "solvent": "Si-Ti",
+  "polytype": "4H",
+  "T_setpoint_C": "1200",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P424-C1",
+  "solvent": "",
+  "polytype": "mixed",
+  "T_setpoint_C": "",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P105-C1",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "1999.85",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ },
+ {
+  "case_id": "P105-C2",
+  "solvent": "Si-Cr",
+  "polytype": "4H",
+  "T_setpoint_C": "1999.85",
+  "delta_T_K": "",
+  "growth_rate_um_per_h": ""
+ }
+]

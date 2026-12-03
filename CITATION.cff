@@ -24,4 +24,4 @@ license: MIT
 repository-code: "https://github.com/yuwancheng-sdu/sic-tssg-dataset"
 references:
   - type: dataset
-    title: "SiC solution growth dataset (776 cases x 55 fields)"
+    title: "SiC solution growth dataset (754 cases x 55 fields)"

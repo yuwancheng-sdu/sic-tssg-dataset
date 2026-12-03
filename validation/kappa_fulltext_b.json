@@ -1,0 +1,72 @@
+[
+ {
+  "case_id": "P136-C1",
+  "step_bunching_present": "1",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": ""
+ },
+ {
+  "case_id": "P265-C1",
+  "step_bunching_present": "1",
+  "surface_rough_reported": "1",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "1"
+ },
+ {
+  "case_id": "P265-C2",
+  "step_bunching_present": "1",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "0"
+ },
+ {
+  "case_id": "P153-C1",
+  "step_bunching_present": "",
+  "surface_rough_reported": "0",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "0"
+ },
+ {
+  "case_id": "P214-C1",
+  "step_bunching_present": "",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "1"
+ },
+ {
+  "case_id": "P114-C1",
+  "step_bunching_present": "1",
+  "surface_rough_reported": "1",
+  "solvent_inclusion": "",
+  "polytype_inclusion": ""
+ },
+ {
+  "case_id": "P469-C1",
+  "step_bunching_present": "1",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "0"
+ },
+ {
+  "case_id": "P424-C1",
+  "step_bunching_present": "",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": ""
+ },
+ {
+  "case_id": "P105-C1",
+  "step_bunching_present": "",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "1"
+ },
+ {
+  "case_id": "P105-C2",
+  "step_bunching_present": "",
+  "surface_rough_reported": "",
+  "solvent_inclusion": "",
+  "polytype_inclusion": "0"
+ }
+]
