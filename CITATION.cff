@@ -25,3 +25,5 @@ repository-code: "https://github.com/yuwancheng-sdu/sic-tssg-dataset"
 references:
   - type: dataset
     title: "SiC solution growth dataset (754 cases x 55 fields)"
+    doi: "10.5281/zenodo.24774396"
+    url: "https://doi.org/10.5281/zenodo.24774396"

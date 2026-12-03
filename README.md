@@ -5,7 +5,7 @@ Code, documentation and a runnable example for the Data Descriptor:
 > **Text-mined dataset of silicon carbide solution growth with defect outcomes using a large language model**
 > *Scientific Data* (under review)
 
-<!-- Zenodo DOI badge will be added here after deposition. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774396.svg)](https://doi.org/10.5281/zenodo.24774396)
 
 ---
 
